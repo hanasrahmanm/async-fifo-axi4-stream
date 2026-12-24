@@ -1,0 +1,12 @@
+*.vcd
+*.fst
+*.lxt
+*.log
+*.out
+obj_dir/
+# Simulation generated files
+*.vcd
+*.fst
+*.vvp
+*.log
+/sim/*_sim
