@@ -1,3 +1,5 @@
+
+`timescale 1ns/1ps
 module read_pointer #(
     parameter int ADDR_WIDTH = 5,
     parameter int PTR_WIDTH  = ADDR_WIDTH + 1

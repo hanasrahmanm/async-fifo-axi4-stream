@@ -1,3 +1,5 @@
+
+`timescale 1ns/1ps
 module sync_w2r #(
     parameter int PTR_WIDTH = 6
 )(

@@ -1,4 +1,4 @@
-
+`timescale 1ns/1ps
 module fifo_empty #(
     parameter int ADDR_WIDTH = 5,
     parameter int PTR_WIDTH  = ADDR_WIDTH + 1

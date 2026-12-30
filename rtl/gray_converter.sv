@@ -1,4 +1,4 @@
-
+`timescale 1ns/1ps
 module gray_converter #(
     parameter int WIDTH = 5
 )(

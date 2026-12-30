@@ -1,4 +1,4 @@
-
+`timescale 1ns/1ps
 module async_fifo #(
     parameter int DATA_WIDTH = 16,
     parameter int FIFO_DEPTH = 32,
@@ -169,3 +169,4 @@ module async_fifo #(
     );
 
 endmodule
+

@@ -1,4 +1,4 @@
-
+`timescale 1ns/1ps
 module sync_r2w #(
     parameter int PTR_WIDTH = 6
 )(

@@ -10,3 +10,16 @@ obj_dir/
 *.vvp
 *.log
 /sim/*_sim
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Simulation outputs
+*.vcd
+*.fst
+
+# Editor files
+.vscode/

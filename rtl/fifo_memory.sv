@@ -1,4 +1,4 @@
-
+`timescale 1ns/1ps
 module fifo_memory #(
     parameter DATA_WIDTH = 16,
     parameter DEPTH      = 32,
